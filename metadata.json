@@ -1,0 +1,7 @@
+{
+  "name": "AutoInspect AI - Vehicle Crash Analyzer",
+  "description": "A sophisticated AI-powered forensic tool for analyzing vehicle damage, environmental conditions, and crash impact points using Gemini VLM.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
